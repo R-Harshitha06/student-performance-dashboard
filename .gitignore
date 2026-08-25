@@ -1,6 +1,5 @@
 # Large model files
-models/random_forest.pkl
-models/scaler.pkl
+ 
 
 # Python cache
 __pycache__/
