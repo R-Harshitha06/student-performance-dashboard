@@ -157,7 +157,7 @@ models/scaler.pkl
 ```bash
 streamlit run app.py
 ```
-Open: **http://localhost:8501**
+Open: https://student-performance-dashboard-ez6gy4zpa7g6ekuwxpdsf4.streamlit.app/
 
 ---
 
