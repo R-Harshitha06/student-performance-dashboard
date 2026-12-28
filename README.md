@@ -90,16 +90,14 @@ Built with **Streamlit** for an intuitive and responsive user experience.
 
 ## 🛠️ Technology Stack
 
-| Category | Tools | Version |
-|---|---|---|
-| Language | Python | 3.11 |
-| Dashboard | Streamlit | Not pinned |
-| Visualization | Plotly, Matplotlib, Seaborn | Not pinned |
-| ML Models | Scikit-Learn | 1.9.0 |
-| Data Processing | Pandas, NumPy | Not pinned |
-| Model Saving | Joblib | Not pinned; not listed in `requirements.txt` |
-
-Versions are taken from `runtime.txt`, `.devcontainer/devcontainer.json`, and `requirements.txt`. Dependencies marked **Not pinned** may resolve to different versions when installed.
+| Category | Tools |
+|---|---|
+| Language | Python |
+| Dashboard | Streamlit |
+| Visualization | Plotly |
+| ML Models | Scikit-Learn |
+| Data Processing | Pandas, NumPy |
+| Model Saving | Joblib |
 
 ### ML Models Used
 - Linear Regression
@@ -123,7 +121,7 @@ student-performance-dashboard/
 ├── src/
 │   ├── preprocess.py           ← data preprocessing
 │   ├── train_model.py          ← model training script
-│   └── predict.py               ← prediction helper
+│   └── predict.py              ← prediction helper
 │
 ├── app.py                      ← main Streamlit dashboard
 ├── requirements.txt            ← dependencies
